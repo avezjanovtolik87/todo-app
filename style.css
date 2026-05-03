@@ -1,0 +1,18 @@
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font-sans); }
+.container { max-width: 500px; margin: 2rem auto; padding: 0 1rem; }
+h1 { font-size: 22px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 1.5rem; }
+.input-row { display: flex; gap: 8px; margin-bottom: 1.5rem; }
+.input-row input { flex: 1; padding: 8px 12px; border: 0.5px solid var(--color-border-secondary); border-radius: var(--border-radius-md); font-size: 15px; background: var(--color-background-primary); color: var(--color-text-primary); outline: none; }
+.input-row input:focus { border-color: var(--color-border-primary); }
+.input-row button { padding: 8px 16px; border: 0.5px solid var(--color-border-secondary); border-radius: var(--border-radius-md); background: var(--color-background-primary); color: var(--color-text-primary); font-size: 15px; cursor: pointer; white-space: nowrap; }
+.input-row button:hover { background: var(--color-background-secondary); }
+#todo-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.todo-item { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-md); background: var(--color-background-primary); }
+.todo-item input[type="checkbox"] { width: 16px; height: 16px; cursor: pointer; flex-shrink: 0; }
+.todo-item span { flex: 1; font-size: 15px; color: var(--color-text-primary); }
+.todo-item span.done { text-decoration: line-through; color: var(--color-text-tertiary); }
+.todo-item button.delete { padding: 4px 10px; border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-md); background: transparent; color: var(--color-text-secondary); font-size: 13px; cursor: pointer; }
+.todo-item button.delete:hover { border-color: var(--color-border-danger); color: var(--color-text-danger); }
+.empty { text-align: center; color: var(--color-text-tertiary); font-size: 14px; padding: 2rem 0; }
